@@ -15,4 +15,4 @@ A collection of my daily web development practice projects, exercises, and mini-
 ## How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/aapka-username/web-dec-practice.git](https://github.com/aapka-username/web-dec-practice.git)
+   git clone [https://github.com/sumitchauhan0423-beep/Web-dev-practice.git]
