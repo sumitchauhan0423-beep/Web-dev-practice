@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms and input tags</title>
+</head>
+
+<body>
+    <form action="post">
+        <label for="username"> Enter your username</label>
+        <input type="text" id="username" placeholder="Enter your username">
+        <br>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        </label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <input type="submit" value="Submit">
+        <!--The <input> tag is commonly used to create form controls. The attributes of this tag define the control's behavior.-->
+
+        <!--<input type="" name="" value="">-->
+
+        <!-- The "type" attribute specifies the type of input control (e.g., text, password, checkbox).
+
+The "name" attribute is used for identifying the control, especially when the data is sent to the server.
+
+The "value" attribute sets a default value for the control, which the user can overwrite.-->
+<input type="text" name="username" placeholder="Enter your username">
+<input type="password" name="password" placeholder="Enter your password">
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+<input type="checkbox" id="subscribe" name="subscribe" value="yes">
+<label for="subscribe">Subscribe to newsletter</label>
+
+    </form>
+</body>
+
+</html>
