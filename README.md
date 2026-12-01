@@ -20,4 +20,4 @@ A collection of my daily web development practice projects, exercises, and mini-
 ## How to Run Locally
 
 1. Clone this repository:
-   git clone [https://github.com/sumitchauhan0423-beep/Web-dev-practice.git](https://github.com/sumitchauhan0423-beep/Web-dev-practice.git)
+   git clone [https://github.com/sumitchauhan0423-beep/Web-dev-practice.git]
